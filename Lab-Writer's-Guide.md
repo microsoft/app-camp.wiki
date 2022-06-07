@@ -9,6 +9,9 @@ ISV needs are different from those of enterprise developers and systems integrat
 | 1 | Apps are written to solve specific problems in an organization. Developers benefit from the structure our tools generate (Teams Toolkit, SPFx, etc.) | Apps are targeted at broader markets. They are often already in production, serving users outside of Microsoft 365. Rewriting with our tools is not practical. |
 | 2 | Solutions are deployed in one or a few tenants | Solutions are deployed at scale to thousands of tenants |
 | 3 | Mix of low-code, pro-code developers, and IT pros | Professional developers, designers, product marketing, support engineers |
+
+
+
 4	Azure AD is a “given” in Microsoft shops	Identity schemes vary widely; popular choices are Auth0, Ping Federate, Okta, Identity Server, Google Identity Platform, Azure AD B2C, and Azure AD.
 5	Captive audience will cope with a few rough edges	Market-driven audience will reward usability and business impact
 6	Service level expectations may be informal and often vary by application and organization.	Service levels are mission critical. ISVs are more likely to invest in devops, CI/CD, geo-redundancy, scalable microservices, etc.

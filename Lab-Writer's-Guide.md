@@ -4,8 +4,8 @@ Teams App Camp aims to provide the skills ISVs need to plan, design, and develop
 The needs of Independent Software Vendors (ISVs) are diverse. These organizations vary widely in both their familiarity and business alignment with Microsoft. Our content should be useful across these spectrums, addressing the needs of Microsoft 365 newcomers and loyalists alike.
 ISV needs are different from those of enterprise developers and systems integrators. Here are a few of the key differences:
 
-|---|---|---|
 |   | Enterprise / Systems Integrators | Independent Software Vendors |
+|---|---|---|
 | 1 | Apps are written to solve specific problems in an organization. Developers benefit from the structure our tools generate (Teams Toolkit, SPFx, etc.) | Apps are targeted at broader markets. They are often already in production, serving users outside of Microsoft 365. Rewriting with our tools is not practical. |
 | 2 | Solutions are deployed in one or a few tenants | Solutions are deployed at scale to thousands of tenants |
 | 3 | Mix of low-code, pro-code developers, and IT pros | Professional developers, designers, product marketing, support engineers |

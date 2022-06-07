@@ -21,8 +21,6 @@ With these factors in mind, most of Microsoft’s existing developer documentati
 * Shows techniques and best practices that are applicable in multi-tenant solutions where dozens or thousands of customers consume the application from a shared hosting environment
 * Assumes a professional developer audience
 
-Lab writers should be aware of this and ensure labs meet these criteria.
-
 ## Guidelines for lab development
 
 App Camp is for experienced developers who are new to Microsoft and may have never used Microsoft Teams. Imagine a Slack developer who uses a Mac and Google Workspace and has never touched a Microsoft product; that developer should be able to consume this content with minimal confusion.
@@ -32,38 +30,11 @@ To accommodate a wide range of developers, the labs should not assume the knowle
 
 Labs should follow the [Microsoft Writing Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/)
 
-## Lab structure
-
-As a foundation, students will begin with a few core labs:
-
-* In the first lab, students set up a simple web application, which is provided. This app is “zero Microsoft” written in vanilla (but modern!) JavaScript; it should be understandable by almost any web developer. Two starting options are available, one for apps that already use Azure AD and one for apps that use some other identity system.
-* Students port the starting web application to a Teams app with tabs that implement Azure AD SSO, even if they started with no Azure AD at all.
-* Students style the app based on the Microsoft Teams UI Kit Figma guidance
-
-Students are then invited to “choose your own adventure” and extend the app in several ways:
-
-* Add app store licensing using an App Source simulator and sample licensing service
-* Add a messaging extension with adaptive cards
-* Add a task module
-* Add deep linking into a Teams application
-* Add a configuration page so the tabs work in Teams channels and group conversations
-* Use Proactive Bots or the Activity Feed API to notify users in Teams 
-* Add a Meeting app
-* Add a conversational bot 
-* Use the Microsoft Graph in Teams apps  
-* (Experimental; sample only) – Run the personal tab and messaging extension in Microsoft Outlook
-
-Short, scenario-based labs (like the [Bot Builder samples](https://github.com/microsoft/BotBuilder-Samples/tree/main/samples/javascript_nodejs)) will allow students to focus on the features they need without completing a long sequence of labs.
-
-## Lab scenario
-
-The labs guide students through the creation of a Northwind Orders application which assists employees in managing orders, products, and inventory. The labs make use of the venerable Northwind database to convey the idea of a “real” application with some business logic. 
-There are nine employees in the Northwind database. Employees are associated with customer orders using a simple foreign-key relationship. Each application user logs in as an employee (though the Northwind employee name and Azure AD user name will vary) and can view “their” orders and drill into details about them. 
-Although the Northwind database isn’t structured for multitenancy (it would need to maintain different employees, orders, products, etc. for each SaaS customer), for development purposes it shows patterns that might be used in an order management SaaS service.
-
 ## Editing the lab instructions
 
 App Camp uses mkdocs to generate a static web site that contains the labs and other instructions. Whatever markup is in the **main** branch will be compiled by github and posted at https://microsoft.github.io/app-camp/.
+
+Lab editors should fork the app-camp repo or, if permitted, work within a branch named with the developer's initials such as "BG-SDKv2Update". When your edits are complete, submit a pull request to the **main** branch.
 
 For local testing, you can install mkdocs on your computer and view the pages locally:
 

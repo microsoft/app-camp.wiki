@@ -1,4 +1,4 @@
-Teams App Camp aims to provide the skills ISVs need to plan, design, and develop applications for the Teams App Store. Based on input from ISV participants in several live workshops and one-on-one consultations, App Camp provides an on-demand virtual workshop tuned to the needs of professional developers with solutions that serve many customers. The workshop is comprised of videos, hands-on labs, and written content.
+Teams App Camp aims to provide the skills ISVs need to plan, design, and develop applications for the Teams App Store. App Camp provides an on-demand virtual workshop tuned to the needs of professional developers with solutions that serve many customers. The workshop is comprised of videos, hands-on labs, and written content. The approach is based on input from ISV participants in several live workshops and one-on-one consultations.
 
 ## Guidelines for lab development
 

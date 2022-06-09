@@ -9,7 +9,7 @@ We should assume that students already have an application and don’t want to s
 To accommodate a wide range of developers, the labs should not assume the knowledge of any particular framework or UI library such as React or Angular. The lab code is written in vanilla (but modern!) JavaScript that runs natively in the [web browsers supported by Microsoft Teams](https://docs.microsoft.com/en-us/microsoftteams/limits-specifications-teams#browsers) and uses the most popular and widely known server framework (Express). Lab writers should avoid taking dependencies on any framework or library that is not itself a best practice for Teams applications such as the Teams JavaScript SDK, MSAL, Bot Framework SDK, and Adaptive Card template SDK. Other libraries and modules may make the code more concise, but they require students to learn them; we should only assume they know JavaScript, Express, and standard web browser features.
 
 ### IMPORTANT NOTES
-* The premise of these labs is that the developer is extending an existing application into Microsoft Teams **without breaking it!** Therefore, the original simple web application should continue to work as each lab is completed.
+* The premise of these labs is that the student is extending an existing application into Microsoft Teams **without breaking it!** Therefore, the original simple web application should continue to work as each lab is completed.
 
 * Unless otherwise noted, the "Extended" labs all build on Lab A03, which is the basic personal tab application.
 

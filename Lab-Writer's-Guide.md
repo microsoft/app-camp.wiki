@@ -21,7 +21,7 @@ To accommodate a wide range of developers, the labs should not assume the knowle
 
 ## Editing the lab instructions
 
-App Camp uses mkdocs to generate a static web site that contains the labs and other instructions. Whatever markup is in the **main** branch will be compiled by github and posted at https://microsoft.github.io/app-camp/.
+App Camp uses mkdocs to generate a static web site that contains the labs and other instructions. Whatever markup is in the **docs** folder in the **main** branch will be compiled by github and posted at https://microsoft.github.io/app-camp/.
 
 Lab editors should fork the app-camp repo or, if permitted, work within a branch named with the developer's initials such as "BG-SDKv2Update". When your edits are complete, submit a pull request to the **main** branch.
 

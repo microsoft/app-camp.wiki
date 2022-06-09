@@ -1,5 +1,33 @@
 Teams App Camp aims to provide the skills ISVs need to plan, design, and develop applications for the Teams App Store. Based on input from ISV participants in several live workshops and one-on-one consultations, App Camp provides an on-demand virtual workshop comprised of videos, hands-on labs, and written content.
 
+## Guidelines for lab development
+
+App Camp is for experienced developers who are new to Microsoft and may have never used Microsoft Teams. Imagine a Slack developer who uses a Mac and Google Workspace and has never touched a Microsoft product; that developer should be able to consume this content with minimal confusion.
+
+We should assume that students already have an application and don’t want to start all over again. We should respect that our ISV’s may already have an established business model and are likely to continue to serve non-Microsoft 365 customers. We should also recognize that ISV’s usually already have their own development toolchain, devops, build process, etc. and not prescribe these things. The strategy is to teach the development tasks that are specific to building a monetized Teams app, and help students understand these tasks well enough to adapt them to their own application and process.
+To accommodate a wide range of developers, the labs should not assume the knowledge of any particular framework or UI library such as React or Angular. The lab code is written in vanilla (but modern!) JavaScript that runs natively in the [web browsers supported by Microsoft Teams](https://docs.microsoft.com/en-us/microsoftteams/limits-specifications-teams#browsers) and uses the most popular and widely known server framework (Express). Lab writers should avoid taking dependencies on any framework or library that is not itself a best practice for Teams applications such as the Teams JavaScript SDK, MSAL, Bot Framework SDK, and Adaptive Card template SDK. Other libraries and modules may make the code more concise, but they require students to learn them; we should only assume they know JavaScript, Express, and standard web browser features.
+
+### IMPORTANT NOTES
+* The premise of these labs is that the developer is extending an existing application into Microsoft Teams **without breaking it!** Therefore, the original simple web application should work as it did originally after completing each lab.
+
+* Unless otherwise noted, the "Extended" labs all build on Lab A03, which is the basic personal tab application.
+
+* Please add your new lab extension to the "All" solution folder as well. The "All" folder is great for demonstrations as all the labs have been completed. If your lab has some conflict with another lab such that they can't be combined in the "All" folder, please try to mitigate this and make it possible for the labs to work together!
+
+* App Camp labs and documentation should follow the [Microsoft Writing Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/).
+
+## Editing the lab instructions
+
+App Camp uses mkdocs to generate a static web site that contains the labs and other instructions. Whatever markup is in the **main** branch will be compiled by github and posted at https://microsoft.github.io/app-camp/.
+
+Lab editors should fork the app-camp repo or, if permitted, work within a branch named with the developer's initials such as "BG-SDKv2Update". When your edits are complete, submit a pull request to the **main** branch.
+
+For local testing, you can install mkdocs on your computer and view the pages locally:
+
+* Follow the instructions to install mkdocs: https://www.mkdocs.org/user-guide/installation/
+* Install material for mkdocs: https://squidfunk.github.io/mkdocs-material/getting-started/
+* At the root of the app-camp repo, run `mkdocs serve`
+
 ## Understanding ISVs
 The needs of Independent Software Vendors (ISVs) are diverse. These organizations vary widely in both their familiarity and business alignment with Microsoft. Our content should be useful across these spectrums, addressing the needs of Microsoft 365 newcomers and loyalists alike.
 ISV needs are different from those of enterprise developers and systems integrators. Here are a few of the key differences:
@@ -21,23 +49,4 @@ With these factors in mind, most of Microsoft’s existing developer documentati
 * Shows techniques and best practices that are applicable in multi-tenant solutions where dozens or thousands of customers consume the application from a shared hosting environment
 * Assumes a professional developer audience
 
-## Guidelines for lab development
 
-App Camp is for experienced developers who are new to Microsoft and may have never used Microsoft Teams. Imagine a Slack developer who uses a Mac and Google Workspace and has never touched a Microsoft product; that developer should be able to consume this content with minimal confusion.
-
-We should assume that students already have an application and don’t want to start all over again. We should respect that our ISV’s may already have an established business model and are likely to continue to serve non-Microsoft 365 customers. We should also recognize that ISV’s usually already have their own development toolchain, devops, build process, etc. and not prescribe these things. The strategy is to teach the development tasks that are specific to building a monetized Teams app, and help students understand these tasks well enough to adapt them to their own application and process.
-To accommodate a wide range of developers, the labs should not assume the knowledge of any particular framework or UI library such as React or Angular. The lab code is written in vanilla (but modern!) JavaScript that runs natively in the [web browsers supported by Microsoft Teams](https://docs.microsoft.com/en-us/microsoftteams/limits-specifications-teams#browsers) and uses the most popular and widely known server framework (Express). Lab writers should avoid taking dependencies on any framework or library that is not itself a best practice for Teams applications such as the Teams JavaScript SDK, MSAL, Bot Framework SDK, and Adaptive Card template SDK. Other libraries and modules may make the code more concise, but they require students to learn them; we should only assume they know JavaScript, Express, and standard web browser features.
-
-Labs should follow the [Microsoft Writing Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/)
-
-## Editing the lab instructions
-
-App Camp uses mkdocs to generate a static web site that contains the labs and other instructions. Whatever markup is in the **main** branch will be compiled by github and posted at https://microsoft.github.io/app-camp/.
-
-Lab editors should fork the app-camp repo or, if permitted, work within a branch named with the developer's initials such as "BG-SDKv2Update". When your edits are complete, submit a pull request to the **main** branch.
-
-For local testing, you can install mkdocs on your computer and view the pages locally:
-
-* Follow the instructions to install mkdocs: https://www.mkdocs.org/user-guide/installation/
-* Install material for mkdocs: https://squidfunk.github.io/mkdocs-material/getting-started/
-* At the root of the app-camp repo, run `mkdocs serve`

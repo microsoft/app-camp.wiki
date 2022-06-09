@@ -13,7 +13,9 @@ To accommodate a wide range of developers, the labs should not assume the knowle
 
 * Unless otherwise noted, the "Extended" labs all build on Lab A03, which is the basic personal tab application.
 
-* Please add your new lab extension to the "All" solution folder as well. The "All" folder is great for demonstrations as all the labs have been completed. If your lab has some conflict with another lab such that they can't be combined in the "All" folder, please try to mitigate this and make it possible for the labs to work together!
+* Please add a folder containing the completed solution for your lab in the [extend with capabilities](https://github.com/microsoft/app-camp/tree/main/src/extend-with-capabilities) folder.
+
+* Please apply your new lab extension to the "All" solution folder as well. The "All" folder is great for demonstrations as all the labs have been completed. If your lab has some conflict with another lab such that they can't be combined in the "All" folder, please try to mitigate this and make it possible for the labs to work together!
 
 * App Camp labs and documentation should follow the [Microsoft Writing Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/).
 

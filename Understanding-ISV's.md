@@ -1,6 +1,6 @@
 App Camp is designed to meet the needs of Independent Software Vendors, based on discussions with a variety of Microsoft partners who have successfully implemented Microsoft Teams apps.
 
-The needs of Independent Software Vendors (ISVs) are diverse. These organizations vary widely in both their familiarity and business alignment with Microsoft. Our content should be useful across these spectrums, addressing the needs of Microsoft 365 newcomers and loyalists alike.
+The needs of Independent Software Vendors (ISVs) are diverse. These organizations vary widely in both their familiarity and business alignment with Microsoft. App Camp content should be useful across these spectrums, addressing the needs of Microsoft 365 newcomers and loyalists alike.
 ISV needs are different from those of enterprise developers and systems integrators. Here are a few of the key differences:
 
 |   | Enterprise / Systems Integrators | Independent Software Vendors |
